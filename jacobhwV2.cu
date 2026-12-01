@@ -1,6 +1,6 @@
 // Name:
 // Optimizing nBody GPU code (round 2, version 3: autotuned, multi-GPU, persistent kernel).
-// nvcc nBodyPart2_v3.cu -o temp -lglut -lm -lGLU -lGL
+// nvcc jacobhwV2.cu -o temp -lglut -lm -lGLU -lGL
 
 /*
  What to do:
